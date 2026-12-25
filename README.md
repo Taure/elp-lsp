@@ -23,9 +23,11 @@ On top of the language server it ships:
 ## Install
 
 ```
-/plugin marketplace add Taure/elp-lsp
-/plugin install elp-lsp@elp-lsp
+/plugin install elp-lsp --marketplace Taure/elp-lsp
 ```
+
+On Claude Code before 2.1.275: `/plugin marketplace add Taure/elp-lsp`, then
+`/plugin install elp-lsp@elp-lsp`.
 
 Restart Claude Code afterwards. Language servers start with the session, so a
 running session does not pick the plugin up.
@@ -121,4 +123,4 @@ larger project it needs fewer turns.
 
 ## Licence
 
-Apache-2.0, see [LICENSE](LICENSE).
+Apache-2.0, see [LICENSE](LICENSE). Not affiliated with WhatsApp or Meta, who develop ELP.
