@@ -42,6 +42,12 @@ If it never loads: run `rebar3 compile` (or `rebar3 as test compile`) so the
 dependencies exist, and check that the session is not inside a git worktree
 nested in another checkout (ELP then walks up and loads the outer project).
 
+If the symptoms persist after the dependencies are built, the server loaded
+the project before `_build` existed and will not reload. Check with
+`elp eqwalize-all` on the command line: if it is clean, the editor
+diagnostics are stale. Trust the command, do not "fix" errors it does not
+report, and tell the user a session restart clears them.
+
 ## Diagnostics after edits
 
 After each edit the server reports compiler errors, ELP lint and eqWAlizer

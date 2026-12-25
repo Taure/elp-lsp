@@ -41,6 +41,15 @@ right. The bundled skill tells Claude to wait and query again.
 and load the outer checkout. Diagnostics then describe the wrong tree. Keep
 worktrees beside the repo: `git worktree add ../repo-branch`.
 
+**Stale diagnostics in fresh checkouts.** If the session starts before the
+dependencies are built (a new worktree, a fresh clone), ELP loads the project
+without them and does not reload once `_build` appears. Diagnostics then keep
+showing `L0003 Unknown application`, OTP calls as undefined and eqWAlizer
+errors that `elp eqwalize-all` on the command line does not report. Run
+`rebar3 as test compile` before starting the session. If the editor
+diagnostics and `elp eqwalize-all` disagree, trust the command and restart the
+session.
+
 **eqWAlizer noise.** Diagnostics include eqWAlizer type errors for every
 module. Two cases make that noisy:
 

@@ -7,7 +7,7 @@
     {
       "name": "elp-lsp",
       "description": "Erlang code intelligence through the Erlang Language Platform (ELP)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "source": "./plugins/elp-lsp",
       "category": "development"
     }
