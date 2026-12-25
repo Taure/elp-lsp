@@ -2,12 +2,14 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "elp-lsp",
   "description": "Erlang language server (ELP) for Claude Code",
-  "owner": { "name": "Daniel Widgren" },
+  "owner": {
+    "name": "Daniel Widgren"
+  },
   "plugins": [
     {
       "name": "elp-lsp",
       "description": "Erlang code intelligence through the Erlang Language Platform (ELP)",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "source": "./plugins/elp-lsp",
       "category": "development"
     }
