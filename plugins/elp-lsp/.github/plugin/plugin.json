@@ -1,0 +1,22 @@
+{
+  "name": "elp-lsp",
+  "description": "Erlang code intelligence through the Erlang Language Platform (ELP): diagnostics, go to definition, find references, call hierarchy, hover",
+  "version": "0.2.0",
+  "author": { "name": "Daniel Widgren" },
+  "homepage": "https://github.com/Taure/elp-lsp",
+  "repository": "https://github.com/Taure/elp-lsp",
+  "license": "Apache-2.0",
+  "keywords": ["erlang", "elp", "lsp", "eqwalizer", "rebar3"],
+  "skills": "skills/",
+  "lspServers": {
+    "elp": {
+      "command": "elp",
+      "args": ["server"],
+      "fileExtensions": {
+        ".erl": "erlang",
+        ".hrl": "erlang",
+        ".escript": "erlang"
+      }
+    }
+  }
+}
