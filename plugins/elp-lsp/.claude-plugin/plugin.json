@@ -1,16 +1,34 @@
 {
   "name": "elp-lsp",
-  "description": "Erlang code intelligence through the Erlang Language Platform (ELP): diagnostics after edits, go to definition, find references, hover",
-  "version": "0.1.1",
-  "author": { "name": "Daniel Widgren" },
+  "description": "Erlang code intelligence through the Erlang Language Platform (ELP): diagnostics after edits, go to definition, find references, call hierarchy, hover, plus hooks that catch an ELP load without built dependencies",
+  "version": "0.2.0",
+  "author": {
+    "name": "Daniel Widgren"
+  },
   "homepage": "https://github.com/Taure/elp-lsp",
   "repository": "https://github.com/Taure/elp-lsp",
   "license": "Apache-2.0",
-  "keywords": ["erlang", "elp", "lsp", "eqwalizer", "rebar3"],
+  "keywords": [
+    "erlang",
+    "elp",
+    "lsp",
+    "eqwalizer",
+    "rebar3"
+  ],
+  "userConfig": {
+    "auto_compile": {
+      "type": "boolean",
+      "title": "Build dependencies at session start",
+      "description": "Run `rebar3 as <profile> compile` at session start when the project's dependencies are not built, so ELP loads with them. Can fetch packages over the network. Off: the plugin only tells Claude to run it.",
+      "default": false
+    }
+  },
   "lspServers": {
     "elp": {
       "command": "elp",
-      "args": ["server"],
+      "args": [
+        "server"
+      ],
       "extensionToLanguage": {
         ".erl": "erlang",
         ".hrl": "erlang",
